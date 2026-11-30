@@ -135,3 +135,6 @@ ts,session,symbol,strategy,side,qty,price,news_action,news_reason,note,dry_run,o
 2026-11-27T16:15:04.859428+00:00,late_morning,SPY,O1,skip,0,0.0,,,hedge: no contract or exposure 52846 < one contract,False,
 2026-11-27T16:15:04.859428+00:00,late_morning,SPY,O2,skip,0,0.0,,,spread: S1 trend not long,False,
 2026-11-27T16:15:04.859428+00:00,late_morning,QQQ,O2,skip,0,0.0,,,spread: S1 trend not long,False,
+2026-11-30T16:15:04.451972+00:00,late_morning,SPY,O1,skip,0,0.0,,,hedge: no contract or exposure 52629 < one contract,False,
+2026-11-30T16:15:04.451972+00:00,late_morning,SPY,O2,skip,0,0.0,,,spread: S1 trend not long,False,
+2026-11-30T16:15:04.451972+00:00,late_morning,QQQ,O2,skip,0,0.0,,,spread: S1 trend not long,False,
