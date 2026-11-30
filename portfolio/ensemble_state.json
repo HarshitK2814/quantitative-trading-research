@@ -1,5 +1,5 @@
 {
-  "peak": 97620.96,
+  "peak": 97795.69,
   "owned": [
     "AAPL",
     "ABBV",
@@ -34,7 +34,6 @@
     "LMT",
     "LOW",
     "MA",
-    "MAR",
     "MCD",
     "MDT",
     "MO",
@@ -45,6 +44,7 @@
     "PEP",
     "PFE",
     "PG",
+    "PH",
     "PM",
     "QQQ",
     "RTX",
@@ -56,7 +56,6 @@
     "T",
     "TJX",
     "TMO",
-    "TRV",
     "UNP",
     "V",
     "VNQ",
@@ -64,7 +63,6 @@
     "VZ",
     "WELL",
     "WFC",
-    "WMB",
     "WMT",
     "XLB",
     "XLE",
