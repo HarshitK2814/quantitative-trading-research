@@ -6,7 +6,8 @@
   "ran": [
     "2026-12-01:open",
     "2026-12-01:mid_morning",
-    "2026-12-01:late_morning"
+    "2026-12-01:late_morning",
+    "2026-12-01:noon"
   ],
   "stopped": {},
   "options": {
