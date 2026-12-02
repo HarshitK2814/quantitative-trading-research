@@ -1,5 +1,5 @@
 {
-  "peak": 97795.69,
+  "peak": 97886.39,
   "owned": [
     "AAPL",
     "ABBV",
@@ -13,7 +13,7 @@
     "BMY",
     "BRK.B",
     "C",
-    "CB",
+    "COF",
     "COST",
     "CVX",
     "DBC",
@@ -35,6 +35,7 @@
     "LIN",
     "LOW",
     "MA",
+    "MAR",
     "MCD",
     "MDT",
     "MO",
@@ -70,7 +71,6 @@
     "XLI",
     "XLK",
     "XLP",
-    "XLU",
     "XLV",
     "XLY",
     "XOM"
