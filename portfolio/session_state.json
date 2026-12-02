@@ -1,11 +1,12 @@
 {
-  "peak_equity": 97924.88,
+  "peak_equity": 97989.49,
   "day": "2026-12-02",
   "day_start_equity": 97921.7,
   "killed": false,
   "ran": [
     "2026-12-02:open",
-    "2026-12-02:mid_morning"
+    "2026-12-02:mid_morning",
+    "2026-12-02:late_morning"
   ],
   "stopped": {},
   "options": {
