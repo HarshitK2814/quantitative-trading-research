@@ -4,7 +4,8 @@
   "day_start_equity": 97427.66,
   "killed": false,
   "ran": [
-    "2026-12-03:open"
+    "2026-12-03:open",
+    "2026-12-03:mid_morning"
   ],
   "stopped": {},
   "options": {
